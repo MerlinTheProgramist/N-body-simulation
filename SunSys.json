@@ -1,0 +1,53 @@
+{
+    "Colours":{
+        "cyan": [0,191,230],
+        "grey": [128,128,128],
+        "red": [255, 0, 0],
+        "yellow": [255, 246, 44]
+    }
+    ,
+    "Planets":[
+        {
+        "name":"Sun",
+        "colour":[255,200,0],
+        "radious":30,
+        "earth_masses":332890,
+
+        
+        "pos":[0,0],
+        "vel":[0,0],
+        
+        "orbiters":
+        [
+            {
+                "name":"Earth",
+                "colour":[0,191,230],
+                "radious":5,
+                "earth_masses":1,
+                
+                "pos":[1,0],
+                "vel":[0,1],
+                
+                "orbiters":[
+                    {
+                        "name":"Moon",
+                        "colour":[0,191,230],
+                        "radious":2,
+                        "earth_masses":0.01,
+                        
+                        "pos":[-0.08,0],
+                        "vel":[1,0.8]    
+                    }
+                ]
+            }
+            
+        ]
+        
+        }
+        
+
+    ]
+    
+
+}
+
